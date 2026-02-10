@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f7f7f7;
+  color: #111;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.nav a:hover {
+  color: black;
+}
+
+/* Banner */
+.banner {
+  background: url("[https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1600](https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1600)")
+    center/cover;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner h1 {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px 25px;
+  font-size: 36px;
+}
+
+/* Shop section */
+.shop {
+  padding: 50px 60px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.price {
+  color: #666;
+  font-size: 14px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
